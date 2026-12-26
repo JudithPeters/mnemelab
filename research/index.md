@@ -30,16 +30,19 @@ In particular, ongoing work focuses on the optimized detection and functional ro
 
 {% include section.html %}
 
-## Working memory
+## Memory control
 {:style="font-weight: var(--bold)"}
 
 {% include figure.html image="images/working-memory-template.jpg" link="images/working-memory-template.jpg" alt="Schematic with two layers, working memory above visual cortex. The template in working memory enhances the matching shape in visual cortex, while the accessory item suppresses its matching shape." caption="In visual search, only the prioritized, attentional template held in working memory enhances activity in visual cortex, whereas unprioritized accessory items suppress it (schematic; Peters et al., [2009](https://doi.org/10.1162/jocn.2009.21083), [2012](https://doi.org/10.1523/JNEUROSCI.0591-12.2012))." width="600px" %}
 
-Why do some items held in memory guide attention while others do not? We study the different states of information in visual working memory.
+Why are we so easily distracted by our own thoughts? And how does the brain select which of the goals held in memory controls attention?
 
-Not every item in visual working memory influences what we attend to. Active items act as an attentional template and directly affect perception, whereas accessory items do not, and items compete for template status. In extrastriate cortex, the target item enhances processing of matching input while accessory items suppress it.
+Working memory can hold several goals at once, but typically only the currently relevant one should guide behaviour. We study when and how the other goals interfere with the task at hand, when people perform tasks concurrently.
 
-Intracranial and lesion studies also point to hippocampal contributions to working memory that conventional fMRI does not easily capture.
+The control of memory output is often likened to a gate that determines which content may drive attention and action. By combining 7 Tesla fMRI with intracranial recordings, we aim to identify how prefrontal, subcortical and medial temporal regions keep this gate closed to irrelevant content, and why it sometimes fails to close. Ultimately, these insights may help to explain the intrusive thoughts that characterise several neuropsychiatric disorders.
+
+### Related publications
+{:style="font-size: 1.15rem"}
 
 {% include citation.html lookup="doi:10.1080/17588928.2022.2131746" %}
 {% include citation.html lookup="doi:10.1523/JNEUROSCI.0591-12.2012" %}

@@ -8,6 +8,11 @@ nav:
 
 # {% include icon.html icon="fa-solid fa-microscope" %}Research
 
+## Current funding
+
+- *Asleep While Awake: Why a Tired Brain Cannot Keep the Wrong Memories Out of Mind and Let the Right Ones In*. NWO SSH Open Competition, 2026–present
+- *Memory’s ripples: how neural replay contributes to human memory of naturalistic episodes*. NWO SSH Open Competition, 2024–present
+
 {% include section.html %}
 
 ## Episodic memory
@@ -57,10 +62,3 @@ Having previously established the feasibility of combining transcranial magnetic
 {:style="margin: 20px 0 10px 0; font-size: 1.15rem"}
 
 {% include references.html papers="doi:10.1371/journal.pbio.1002420 doi:10.1038/s42003-020-0764-0 doi:10.1152/jn.00071.2012 doi:10.1016/j.pneurobio.2011.04.004" %}
-
-{% include section.html %}
-
-## Current funding
-
-- *Asleep While Awake: Why a Tired Brain Cannot Keep the Wrong Memories Out of Mind and Let the Right Ones In*. NWO SSH Open Competition, 2026–present
-- *Memory’s ripples: how neural replay contributes to human memory of naturalistic episodes*. NWO SSH Open Competition, 2024–present

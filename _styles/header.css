@@ -52,7 +52,8 @@ header a {
 
 .subtitle {
   opacity: 0.9;
-  font-weight: var(--thin);
+  font-size: 0.9rem;
+  font-weight: var(--regular);
 }
 
 .nav-toggle {
@@ -99,7 +100,7 @@ nav > a:hover {
   color: var(--primary);
 }
 
-@media (max-width: 700px) {
+@media (max-width: 900px) {
   header:not([data-big]) {
     justify-content: flex-end;
   }

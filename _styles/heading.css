@@ -9,7 +9,7 @@ h6 {
   font-weight: var(--semi-bold);
   color: var(--subtitle-color);
   text-align: left;
-  letter-spacing: 1px;
+  letter-spacing: 0;
 }
 
 h1 {

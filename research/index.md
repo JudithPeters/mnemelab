@@ -33,7 +33,7 @@ In particular, ongoing work focuses on the optimized detection and functional ro
 ## Working memory
 {:style="font-weight: var(--bold)"}
 
-{% include figure.html image="images/working-memory-template.jpg" link="images/working-memory-template.jpg" alt="Schematic with two layers, working memory above visual cortex. The template in working memory enhances the matching shape in visual cortex, while the accessory item suppresses its matching shape." caption="Only the prioritized, attentional template held in working memory enhances activity in visual cortex, whereas unprioritized accessory items suppress it (schematic; Peters et al., [2009](https://doi.org/10.1162/jocn.2009.21083), [2012](https://doi.org/10.1523/JNEUROSCI.0591-12.2012))." width="600px" %}
+{% include figure.html image="images/working-memory-template.jpg" link="images/working-memory-template.jpg" alt="Schematic with two layers, working memory above visual cortex. The template in working memory enhances the matching shape in visual cortex, while the accessory item suppresses its matching shape." caption="In visual search, only the prioritized, attentional template held in working memory enhances activity in visual cortex, whereas unprioritized accessory items suppress it (schematic; Peters et al., [2009](https://doi.org/10.1162/jocn.2009.21083), [2012](https://doi.org/10.1523/JNEUROSCI.0591-12.2012))." width="600px" %}
 
 Why do some items held in memory guide attention while others do not? We study the different states of information in visual working memory.
 

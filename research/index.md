@@ -13,7 +13,7 @@ nav:
 ## Episodic memory
 {:style="font-weight: var(--bold)"}
 
-{% include figure.html image="images/theme-memory.jpg" caption="Simulated multichannel field potentials with two ripple events (illustration, not data)." width="600px" %}
+{% include figure.html image="images/hippocampal-ripples.png" link="images/hippocampal-ripples.png" alt="Hippocampal ripples. Top: a depth electrode in the hippocampus and two short voltage traces with a ripple marked in blue. Bottom: the average ripple over time and its power between 60 and 140 Hz." width="600px" radius="5% / 7.3%" %}
 
 How are experiences encoded and consolidated into lasting memories?<br>
 And how are laid-down memories subsequently retrieved?

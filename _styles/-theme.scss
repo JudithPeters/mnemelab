@@ -1,13 +1,17 @@
 ---
 ---
 
-// colors
+// colors: the lab's scheme (cream, blue, grey-teal, coral, amber)
 [data-dark="false"] {
   --primary: #0b5c94;
-  --secondary: #e8754f;
+  --secondary: #cc625e;
+  --title-color: #0b5c94;
+  --subtitle-color: #b04a46; // coral, darkened to stay readable
+  --line: #f8a744;
+  --icon: #83a3b1;
   --text: #14212e;
   --background: #ffffff;
-  --background-alt: #f3f7fb;
+  --background-alt: #f6f2e7;
   --light-gray: #e0e0e0;
   --gray: #808080;
   --dark-gray: #404040;
@@ -16,6 +20,10 @@
 [data-dark="true"] {
   --primary: #7cc3ea;
   --secondary: #b9512f;
+  --title-color: #7cc3ea;
+  --subtitle-color: #f0a09c;
+  --line: #f8a744;
+  --icon: #83a3b1;
   --text: #ffffff;
   --background: #0c1c2e;
   --background-alt: #122840;

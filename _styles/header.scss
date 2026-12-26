@@ -4,7 +4,7 @@
 $logo-big: 80px;
 $logo: 40px;
 $big-padding: 100px;
-$collapse: 700px;
+$collapse: 900px;
 $sticky: true;
 
 header {
@@ -64,7 +64,8 @@ header a {
 
 .subtitle {
   opacity: 0.9;
-  font-weight: var(--thin);
+  font-size: 0.9rem;
+  font-weight: var(--regular);
 }
 
 .nav-toggle {

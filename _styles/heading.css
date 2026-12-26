@@ -49,4 +49,10 @@ h6 {
   color: var(--icon);
 }
 
+.dimension {
+  color: var(--title-color);
+  font-size: 1.35rem;
+  font-weight: var(--bold);
+}
+
 /*# sourceMappingURL=heading.css.map */

@@ -15,7 +15,7 @@ nav:
 
 {% include section.html %}
 
-## Research dimensions
+## Research directions
 
 ### Episodic memory
 {:.dimension}
@@ -42,7 +42,7 @@ Why are we so easily distracted by our own thoughts? And how does the brain sele
 
 Working memory can hold several goals at once, but typically only the currently relevant one should guide behaviour. We study when and how the other goals interfere with the task at hand, when people perform tasks concurrently.
 
-The control of memory output is often likened to a gate that determines which content may drive attention and action. By combining 7 Tesla fMRI with intracranial recordings, we aim to identify how prefrontal, subcortical and medial temporal regions keep this gate closed to irrelevant content, and why it sometimes fails to close. Ultimately, these insights may help to explain the intrusive thoughts that characterise several neuropsychiatric disorders.
+The control of memory output is often likened to a gate that determines which content may drive attention and action. By combining 7 Tesla fMRI with intracranial recordings, we aim to identify how prefrontal, subcortical and medial temporal regions keep this gate closed to irrelevant content, and why it sometimes fails. Ultimately, these insights may help to explain the intrusive thoughts that characterise several neuropsychiatric disorders.
 
 #### Related publications
 {:style="margin: 20px 0 10px 0; font-size: 1.05rem"}

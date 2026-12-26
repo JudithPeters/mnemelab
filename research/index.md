@@ -56,6 +56,8 @@ At 7 Tesla, higher sensitivity and spatial resolution make it possible to resolv
 
 We also combine transcranial magnetic stimulation (TMS) with concurrent EEG and fMRI. TMS non-invasively perturbs a targeted region, EEG tracks the oscillatory state of the brain at that moment, and fMRI shows how the induced activity spreads through cortical and subcortical networks. After establishing that this combination is feasible, we found that strong alpha power before a TMS pulse reduced the evoked responses throughout the motor network, including the striatum and thalamus, in participants whose motor network responded to TMS.
 
+{% include figure.html image="images/tms-eeg-fmri.jpg" link="images/tms-eeg-fmri.jpg" alt="Schematic of concurrent TMS-EEG-fMRI: a TMS coil over the premotor cortex, an EEG cap and an MRI scanner, comparing weak network responses after strong alpha with strong responses after weak alpha." caption="Concurrent TMS-EEG-fMRI (schematic). When parietal EEG alpha power is strong just before a TMS pulse, the evoked fMRI response is weaker throughout the motor network ([Peters et al., 2020](https://doi.org/10.1038/s42003-020-0764-0)). Head image: MNI ICBM 152 template." width="100%" %}
+
 {% include citation.html lookup="doi:10.1371/journal.pbio.1002420" %}
 {% include citation.html lookup="doi:10.1038/s42003-020-0764-0" %}
 {% include citation.html lookup="doi:10.1152/jn.00071.2012" %}

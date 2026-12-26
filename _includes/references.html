@@ -1,0 +1,10 @@
+{% comment %}
+  compact reference list
+  papers: identifiers from _data/sources.yaml, separated by spaces
+{% endcomment %}
+{% assign papers = include.papers | split: " " %}
+<ul class="references">
+  {% for paper in papers %}
+    {% include citation.html lookup=paper style="compact" %}
+  {% endfor %}
+</ul>
